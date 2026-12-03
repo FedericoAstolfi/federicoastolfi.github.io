@@ -54,7 +54,7 @@ thesis:
 
 talks:
   - date: "Nov 2026"
-    title: "Decoding the Surface Code with Graph Neural Networks"
+    title: "A Code-Agnostic Graph Neural Network Decoder"
     conf: "European Conference on Quantum and Complex Matter (ECQCM'26) — Strasbourg, France"
     meta: "Talk · Mon November 30, 4:30 p.m."
     authors: "Federico Astolfi, Guido Pupillo"
