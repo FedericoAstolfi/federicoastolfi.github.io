@@ -53,6 +53,12 @@ thesis:
       }
 
 talks:
+  - date: "Nov 2026"
+    title: "Decoding the Surface Code with Graph Neural Networks"
+    conf: "European Conference on Quantum and Complex Matter (ECQCM'26) — Strasbourg, France"
+    meta: "Talk · Mon November 30, 4:30 p.m."
+    authors: "Federico Astolfi, Guido Pupillo"
+    abstract: "Decoding is a fundamental component of quantum error correction, and its accuracy and scalability directly limit the performance of any fault-tolerant architecture. In this talk, I present a decoding strategy based on Graph Neural Networks (GNNs) that operates directly on the graph structure of the detector error model (DEM) generated for the surface code. By representing syndromes, error mechanisms, and logical observables as nodes of a heterogeneous graph, and letting the network learn through message passing along the DEM connectivity, the decoder infers the most likely logical correction without relying on hand-crafted matching rules. I discuss its performance against established decoders such as Minimum-Weight Perfect Matching, examining both logical error rate across code distances and the ability of a single trained model to generalize to error regimes and code sizes not seen during training. Finally, I highlight the current limitations of the approach — including training cost, inference latency, and scalability to larger distances — and outline the open challenges that must be addressed for learned decoders to become a practical alternative in real quantum hardware."
   - date: "Jun 2026"
     title: "Decoding the Surface Code with Graph Neural Networks"
     conf: "57th Annual Meeting of APS DAMOP — Providence, Rhode Island"
